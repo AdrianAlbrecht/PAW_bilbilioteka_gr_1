@@ -193,6 +193,16 @@ footer {
     border-radius: 8px;
 }
 
+.danger-link,
+.danger-button {
+    background-color: #9f2f2f;
+}
+
+.danger-link:hover,
+.danger-button:hover {
+    background-color: #7d2020;
+}
+
 @media (max-width: 700px) {
 
     header {
